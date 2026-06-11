@@ -1,0 +1,67 @@
+
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ffb347,#ffcc33);
+    font-family:Arial,sans-serif;
+}
+
+.game{
+    width:90%;
+    max-width:500px;
+    text-align:center;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+.score-box{
+    margin-bottom:20px;
+}
+
+#score{
+    font-size:4rem;
+    color:#ff8c00;
+}
+
+.cookie{
+    width:180px;
+    height:180px;
+    border:none;
+    border-radius:50%;
+    font-size:90px;
+    cursor:pointer;
+    background:#fff4d6;
+    transition:.15s;
+}
+
+.cookie:hover{
+    transform:scale(1.05);
+}
+
+.cookie:active{
+    transform:scale(.95);
+}
+
+.stats{
+    margin-top:20px;
+    font-size:1.1rem;
+}
+
+.reset{
+    margin-top:20px;
+    border:none;
+    background:#e53935;
+    color:white;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+}
